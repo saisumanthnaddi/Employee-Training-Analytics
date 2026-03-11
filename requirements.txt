@@ -1,0 +1,26 @@
+# Database connectivity
+psycopg2-binary==2.9.9
+pymysql==1.1.0
+sqlalchemy==2.0.25
+
+# Data processing
+pandas==2.2.0
+numpy==1.26.3
+
+# Visualization and dashboards
+plotly==5.18.0
+dash==2.14.2
+dash-bootstrap-components==1.5.0
+matplotlib==3.8.2
+seaborn==0.13.1
+
+# Reporting
+jinja2==3.1.3
+openpyxl==3.1.2
+
+# Configuration
+python-dotenv==1.0.1
+pyyaml==6.0.1
+
+# Utilities
+python-dateutil==2.8.2

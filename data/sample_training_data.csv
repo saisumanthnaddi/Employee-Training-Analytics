@@ -1,0 +1,16 @@
+employee_id,employee_name,email,department,job_title,hire_date,status
+1,John Smith,john.smith@company.com,Engineering,Software Engineer,2020-03-15,active
+2,Sarah Johnson,sarah.johnson@company.com,Human Resources,HR Manager,2019-07-01,active
+3,Michael Chen,michael.chen@company.com,Engineering,Senior Developer,2018-11-20,active
+4,Emily Davis,emily.davis@company.com,Sales,Sales Representative,2021-02-10,active
+5,Robert Wilson,robert.wilson@company.com,Marketing,Marketing Specialist,2020-09-05,active
+6,Jennifer Brown,jennifer.brown@company.com,Engineering,DevOps Engineer,2019-04-12,active
+7,David Lee,david.lee@company.com,Finance,Financial Analyst,2021-06-18,active
+8,Lisa Anderson,lisa.anderson@company.com,Human Resources,Recruiter,2020-01-22,active
+9,James Taylor,james.taylor@company.com,Sales,Account Manager,2019-10-08,active
+10,Maria Garcia,maria.garcia@company.com,Engineering,QA Engineer,2021-03-30,active
+11,Christopher Martinez,chris.martinez@company.com,Marketing,Content Manager,2020-08-14,active
+12,Amanda White,amanda.white@company.com,Finance,Senior Accountant,2018-05-25,active
+13,Daniel Thomas,daniel.thomas@company.com,Engineering,Tech Lead,2017-09-12,active
+14,Jessica Moore,jessica.moore@company.com,Sales,Sales Director,2016-11-03,active
+15,Matthew Jackson,matthew.jackson@company.com,Human Resources,HR Coordinator,2021-04-07,active
